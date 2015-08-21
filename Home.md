@@ -6,8 +6,7 @@ In this Wiki pages, we explain how to download code, compile it, and use the too
 
 List of wiki contents *(actually same contents isn't completed)*
 
-* Requirements
-* Installation steps
-* Download the latest code version
+* [Installation requirements](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Installation-requirements)
+* [Download the latest code version](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Download-the-latest-code-version)
 * Compile it
 * Connect to uNav and use it
