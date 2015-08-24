@@ -20,7 +20,7 @@ $ mkdir ~/devel/orblibcpp
 $ cd ~/devel/orblibcpp
 $ git clone https://github.com/officinerobotiche/orblibcpp.git
 ```
-If you want to somehow contribute to the project, you may use a *Fork* of the code on your GitHub account, and then submit your contribution using a *Pull request*.
+> If you want to somehow contribute to the project, you may use a *Fork* of the code on your GitHub account, and then submit your contribution using a *Pull request*.
 
 ---
 Now you are ready to next step of the guide: **[Compile](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Compile)**.
