@@ -1,4 +1,4 @@
-## Clone source code
+### Clone source code
 To compile the source code, you need to download the latest version of code from a specific GitHub repository.
 
 At first you need to create a base directory on your PC where store all project code, if you don't have it create a folder under user directory whit the followed command.
