@@ -8,5 +8,5 @@ List of wiki contents *(actually same contents isn't completed)*
 
 * [Installation requirements](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Installation-requirements)
 * [Download the latest code version](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Download-the-latest-code-version)
-* Compile it
+* [Compile](https://github.com/officinerobotiche/uNav_PID_Tuner/wiki/Compile)
 * Connect to uNav and use it
